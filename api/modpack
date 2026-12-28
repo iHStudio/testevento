@@ -1,6 +1,6 @@
 {
-  "version": "1.21.1",
-  "url": "https://github.com/iHStudio/testevento/releases/download/1.21.1/modpack.ihpack",
+  "version": "1.0.0",
+  "url": "https://github.com/iHStudio/testevento/releases/download/1.0.0/modpack.ihpack",
   "sha256": "24ee6f065cd1f5a271549408196e0561ef722584ab0c89e3cdc6d190ce26d8b4",
   "size": 82705302,
   "encrypted": true

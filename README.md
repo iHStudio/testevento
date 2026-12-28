@@ -7,6 +7,5 @@
 - **Minecraft:** 1.21.1
 - **Loader:** Fabric 0.20.1
 - **Versión:** 1.0.0
-- **RAM recomendada:** 7 GB
 
 Se juega con **iH Studio Launcher**.
